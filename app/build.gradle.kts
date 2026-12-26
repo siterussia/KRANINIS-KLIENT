@@ -6,11 +6,11 @@ plugins {
 }
 
 android {
-    namespace = "com.kranin.client"
+    namespace = "com.mrtape.prod"
     compileSdk = 35
 
     defaultConfig {
-        applicationId = "com.kranin.client"
+        applicationId = "com.mrtape.prod"
         minSdk = 26
         targetSdk = 35
         versionCode = 1
