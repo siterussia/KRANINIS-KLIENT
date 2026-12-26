@@ -6,7 +6,7 @@
 
     <application
         android:allowBackup="false"
-        android:label="KRANIN CLIENT"
+        android:label="VISARR RUSSIA"
         android:theme="@android:style/Theme.Material.NoActionBar"
         android:usesCleartextTraffic="true">
 
