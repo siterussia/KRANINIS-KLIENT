@@ -1,5 +1,5 @@
 
-package com.kranin.client
+package com.mrtape.prod
 
 import android.os.Bundle
 import androidx.activity.ComponentActivity
